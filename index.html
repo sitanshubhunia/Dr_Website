@@ -157,6 +157,15 @@
 .secondary-action:hover{border-color:var(--accent);color:var(--accent)}
 @media(max-width:900px){.appointment-options{grid-template-columns:1fr}}
 @media(max-width:560px){.appointment-choice{grid-template-columns:1fr;padding:22px}.appointment-choice-icon{width:46px;height:46px}}
+
+/* Floating page navigation — theme-aware and keyboard accessible */
+.page-scroll-controls{position:fixed;right:22px;bottom:22px;z-index:45;display:flex;flex-direction:column;gap:9px;padding:6px;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(14px);box-shadow:var(--shadow)}
+.page-scroll-controls button{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--line);border-radius:13px;background:var(--surface);color:var(--ink);font:700 21px/1 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.page-scroll-controls button:hover{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-1px)}
+.page-scroll-controls button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.page-scroll-controls button[hidden]{display:none}
+@media(max-width:560px){.page-scroll-controls{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));gap:7px;padding:5px;border-radius:16px}.page-scroll-controls button{width:40px;height:40px;border-radius:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page-scroll-controls button{transition:none}}
 </style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://sitanshubhunia.github.io/Dr_Website/#website","url":"https://sitanshubhunia.github.io/Dr_Website/","name":"Dr. Soumyajit Ghosh","inLanguage":"en-IN"},{"@type":"WebPage","@id":"https://sitanshubhunia.github.io/Dr_Website/#webpage","url":"https://sitanshubhunia.github.io/Dr_Website/","name":"Dr. Soumyajit Ghosh | Cardiac Surgeon in Kolkata","description":"Dr. Soumyajit Ghosh is a cardiothoracic, vascular and robotic surgeon in Kolkata. Explore his professional profile, cardiac surgery information, research references and Desun Hospital appointment options.","inLanguage":"en-IN","isPartOf":{"@id":"https://sitanshubhunia.github.io/Dr_Website/#website"},"about":{"@id":"https://sitanshubhunia.github.io/Dr_Website/#physician"},"mainEntity":{"@id":"https://sitanshubhunia.github.io/Dr_Website/#physician"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://drsoumyajitghosh.in/wp-content/themes/cardiology/assets/img/dr-ghosh.jpg"}},{"@type":["Person","IndividualPhysician"],"@id":"https://sitanshubhunia.github.io/Dr_Website/#physician","name":"Dr. Soumyajit Ghosh","url":"https://sitanshubhunia.github.io/Dr_Website/","image":"https://drsoumyajitghosh.in/wp-content/themes/cardiology/assets/img/dr-ghosh.jpg","description":"Cardiothoracic, vascular and robotic surgeon listed by Desun Hospitals in Kolkata. This website provides professional profile information and general patient education.","jobTitle":"Senior Consultant — Cardio-Thoracic, Vascular & Robotic Surgeon","medicalSpecialty":"Cardiothoracic, vascular and robotic surgery","knowsAbout":["Coronary artery bypass grafting (CABG)","Heart valve surgery","Aortic surgery","Thoracic and vascular surgery","Minimally invasive cardiac surgery"],"hospitalAffiliation":{"@id":"https://sitanshubhunia.github.io/Dr_Website/#desun-hospital"},"practicesAt":{"@id":"https://sitanshubhunia.github.io/Dr_Website/#desun-hospital"},"alumniOf":{"@type":"EducationalOrganization","name":"IPGME&R / SSKM Hospital"},"sameAs":["https://desunhospital.com/doctor/dr-soumyajit-ghosh/","https://youtube.com/@dr.soumyajitghosh"]},{"@type":"Hospital","@id":"https://sitanshubhunia.github.io/Dr_Website/#desun-hospital","name":"Desun Hospitals","url":"https://desunhospital.com/","telephone":"+91 90517 15171","address":{"@type":"PostalAddress","streetAddress":"Desun More, Kasba Golpark, EM Bypass","addressLocality":"Kolkata","addressRegion":"West Bengal","postalCode":"700107","addressCountry":"IN"}}]}</script>
 </head><body>
 <header class="top"><a class="brand" href="#home"><span class="brandmark">+</span><span>SG<span class="dot">.</span></span></a><nav id="nav"><a href="#profile">Profile</a><a href="#expertise">Treatments</a><a href="#stories">Patient Stories</a><a href="#gallery">Gallery</a><a href="#videos">Videos</a><a href="#patient-guide">Patient Guide</a><a href="#faq">FAQs</a><a href="#academic">Research</a><a href="#appointment">Book Appointment</a></nav><div class="actions"><button id="theme" class="iconbtn" aria-label="Toggle dark mode">☾</button><button id="menu" class="iconbtn menu" aria-label="Open menu">☰</button></div></header>
@@ -223,7 +232,12 @@
   <div class="clinic-map-frame"><iframe title="Google Map showing Desun Hospital, Kolkata" src="https://www.google.com/maps?q=Desun+Hospital%2C+Desun+More%2C+Kasba+Golpark%2C+Kolkata+700107&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
 </div></section>
 <section id="sources" class="sources"><div><span class="section-tag">SOURCES & VERIFICATION</span><h2>Evidence-led by design.</h2><p class="muted">Compiled from the linked public records and professional listings. Roles, qualifications and appointment availability should be reconfirmed before publication.</p></div><div class="source-list"><a href="https://desunhospital.com/doctor/dr-soumyajit-ghosh/" target="_blank" rel="noopener"><span>01</span><b>Desun Hospital — Doctor Profile</b><small>Current designation, qualifications and listed areas of practice</small><i>↗</i></a><a href="https://accr.natboard.edu.in/online_user/faculty_in_department.php?token=zRs%29aUwAN%24mTCq3I18pjOV4Dbc5kBX1YEo3MgS6itx0eQG4LW94lHZvJv%29CABuW3%28Fm817PaUToY" target="_blank" rel="noopener"><span>02</span><b>National Board of Examinations in Medical Sciences</b><small>2026 faculty listing: DrNB CTVS faculty at Manipal Hospitals EM Bypass, formerly Medica</small><i>↗</i></a><a href="https://ipgmer.gov.in/pdf/AnnualReports/AnnualReport2012.pdf" target="_blank" rel="noopener"><span>03</span><b>IPGME&R / SSKM Hospital Annual Report</b><small>Official record listing Dr. Ghosh among 2012–2015 MCh CTVS trainees</small><i>↗</i></a><a href="https://journals.sagepub.com/doi/10.1177/26324636221104873" target="_blank" rel="noopener"><span>04</span><b>Indian Journal of Clinical Cardiology</b><small>2022 case report listing Dr. Ghosh with Medica Cardiovascular & Thoracic Surgery</small><i>↗</i></a><a href="https://doaj.org/article/cb206b026d0c4bffb65ed53e764ac553" target="_blank" rel="noopener"><span>05</span><b>Indian Journal of Transplantation / DOAJ</b><small>2025 multi-centre West Bengal heart-transplant paper with Dr. Ghosh as co-author</small><i>↗</i></a><a href="https://timesofindia.indiatimes.com/city/kolkata/first-heart-transplant-under-swasthya-sathi/articleshow/92968425.cms" target="_blank" rel="noopener"><span>06</span><b>Times of India — Swasthya Sathi transplant</b><small>2022 report naming Dr. Ghosh among the Medica transplant team</small><i>↗</i></a></div></section>
-</main><footer><div class="footer-brand"><span class="brandmark">+</span><b>Dr. Soumyajit Ghosh</b></div><p>Cardiac surgery information & patient guidance · Kolkata</p><small>General information only; not medical advice or an emergency service. Contact details and profile information should be reconfirmed with the clinic before appointments.</small></footer><script>
+</main><footer><div class="footer-brand"><span class="brandmark">+</span><b>Dr. Soumyajit Ghosh</b></div><p>Cardiac surgery information & patient guidance · Kolkata</p><small>General information only; not medical advice or an emergency service. Contact details and profile information should be reconfirmed with the clinic before appointments.</small></footer>
+<div class="page-scroll-controls" id="page-scroll-controls" role="group" aria-label="Page navigation">
+<button type="button" id="go-page-top" aria-label="Go to top" title="Go to top" hidden>↑</button>
+<button type="button" id="go-page-bottom" aria-label="Go to bottom" title="Go to bottom">↓</button>
+</div>
+<script>
 const root=document.documentElement,theme=document.getElementById('theme'),menu=document.getElementById('menu'),nav=document.getElementById('nav');const saved=localStorage.getItem('sg-theme');if(saved)root.dataset.theme=saved;else root.dataset.theme='dark';function update(){theme.textContent=root.dataset.theme==='dark'?'☀':'☾'}update();theme.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('sg-theme',root.dataset.theme);update()};function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu');menu.textContent='☰'}menu.onclick=()=>{const isOpen=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(isOpen));menu.setAttribute('aria-label',isOpen?'Close menu':'Open menu');menu.textContent=isOpen?'✕':'☰'};document.querySelectorAll('nav a').forEach(a=>a.onclick=closeMenu);document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menu.contains(e.target))closeMenu()});
 
 
@@ -256,4 +270,26 @@ const galleryExtraNote=document.getElementById('gallery-extra-note');
 galleryMore.addEventListener('click',()=>{const expanded=galleryMore.getAttribute('aria-expanded')!=='true';galleryMore.setAttribute('aria-expanded',String(expanded));galleryGrid.classList.toggle('expanded',expanded);galleryExtraNote.hidden=!expanded;galleryMore.innerHTML=expanded?'Show less <span aria-hidden="true">−</span>':'View more <span aria-hidden="true">＋</span>';});
 
 // Appointment section now links to Desun Hospital's official booking page and published WhatsApp contact.
+
+
+// Floating Go to Top / Go to Bottom controls. Visibility adapts to page position.
+const goTop=document.getElementById('go-page-top');
+const goBottom=document.getElementById('go-page-bottom');
+function updatePageScrollControls(){
+  if(!goTop||!goBottom)return;
+  const y=window.scrollY||document.documentElement.scrollTop;
+  const maxScroll=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+  goTop.hidden=y<220;
+  goBottom.hidden=maxScroll-y<220;
+}
+function scrollPageTo(target){
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({top:target==='top'?0:document.documentElement.scrollHeight,behavior:reduce?'auto':'smooth'});
+}
+goTop.addEventListener('click',()=>scrollPageTo('top'));
+goBottom.addEventListener('click',()=>scrollPageTo('bottom'));
+let scrollControlsFrame=false;
+window.addEventListener('scroll',()=>{if(!scrollControlsFrame){scrollControlsFrame=true;window.requestAnimationFrame(()=>{updatePageScrollControls();scrollControlsFrame=false;});}},{passive:true});
+window.addEventListener('resize',updatePageScrollControls);
+updatePageScrollControls();
 </script></body></html>
